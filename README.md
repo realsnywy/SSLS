@@ -1,12 +1,12 @@
 # SSLS - Snywy's Silly Little Script
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/e8483ac8-a527-4f48-b5b0-714b7cca3c2a" width="150" alt="SSLS Logo">
+  <img src="SSLS.svg" width="150" alt="SSLS Logo">
 </p>
 
 Um utilitário de automação modular em PowerShell projetado para configurar o Windows 11 (e 10) rapidamente após uma formatação. Instale seus programas favoritos, aplique otimizações de sistema e acesse atalhos úteis com facilidade.
 
-> **Nota:** Este projeto está em desenvolvimento e é destinado para "uso ultra-pessoal", moldado especificamente para minhas necessidades. Atualizações serão raras e focadas apenas no que eu uso, então não espere suporte frequente ou novos recursos genéricos.
+> **Nota:** Projeto **pausado** e de "uso ultra-pessoal", feito para as minhas necessidades. Parei de usar o Windows no dia a dia, então não há mais desenvolvimento ativo — talvez eu faça um rework para Linux no futuro, mas sem prazo nem garantia. O código atual continua disponível e funcional para Windows.
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/b7db595d-48ce-427f-a87f-686ded2a3ce1" alt="Programas" width="45%"/>
